@@ -13,6 +13,14 @@ signal from bullshit:
 > true-but-misleading, unfalsifiable, all-vibes-no-content — sail right through. `bs-buster`
 > exists to catch those, and it leans on `claim-check` for the parts that *are* checkable.
 
+> *"That is one **big** pile of... claims."* — bs-buster, probably
+
+<p align="center">
+  <img src="assets/anim/bs-o-meter.gif" alt="The BS-O-METER needle climbs from LOW to OFF-THE-CHARTS as the pile grows" width="380">
+  &nbsp;&nbsp;
+  <img src="assets/anim/bs-buster-flush.gif" alt="A glowing BEATS-GPT-4 hype post gets atomized, tagged, and stamped BUSTED" width="380">
+</p>
+
 ## Why a pair?
 
 | | `claim-check` | `bs-buster` |
